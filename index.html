@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Гурт «Грим та Грім»</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link href="main.css" rel="stylesheet" />
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">G&G</div>
+
+  <nav>
+    <ul>
+      <li><a href="#hero">Головна</a></li>
+      <li><a href="#events">Концерти</a></li>
+      <li><a href="#about">Про нас</a></li>
+      <li> <a href="#history">Історія</a></li>
+      <li><a href="#contact">Контакти</a></li>
+    </ul>
+
+    <div class="burger" onclick="toggleMenu()">
+      <div></div><div></div><div></div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <span class="close-btn" onclick="toggleMenu()">&times;</span>
+    <a href="#hero" onclick="toggleMenu()">Головна</a>
+    <a href="#events" onclick="toggleMenu()">Концерти</a>
+    <a href="#about" onclick="toggleMenu()">Про нас</a>
+    <a href="#history" onclick="toggleMenu()">Історія</a>
+    <a href="#contact" onclick="toggleMenu()">Контакти</a>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <h1>Гурт «Грим та Грім»</h1>
+  <h1>Гурт «Грим та Грім»</h1>
+  <p>Справжній український рок, який гуркоче у серці.</p>
+  <p>"Грим та Грім" - це поеднання <a href="#about">потужних</span></a> гітарних рифів, чесних текстів і вибухової енергії сцени. Ми граємо для тих, хто цінує живий звук, свободу та силу музики.</p>
+  <p><a href="#events">Наші концерти</a> - це завжди контакт з залом, драйв і емоції. Приєднуйтесь до нас на найближчіх виступах і відчуй цей саунд наживо!</p>
+  <a href="#" class="btn" onclick="openPopup('popupTicket')">ЗАМОВИТИ КВИТОК</a>
+</section>
+
+<div class="content" id="events">
+<section class="events-table">
+  <h2>Найближчі концерти</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Місто / Заклад</th>
+        <th>К-сть місць</th>
+        <th>Дата і час</th>
+        <th></th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Київ — Docker-G Pub</td>
+        <td>250</td>
+        <td>25.10.2025, 19:00</td>
+        <td><button class="btn" onclick="openPopup('popupTicket')">Замовити квиток</button></td>
+      </tr>
+
+      <tr>
+        <td>Львів — !FESTrepublic</td>
+        <td>400</td>
+        <td>01.11.2025, 20:00</td>
+        <td><button class="btn" onclick="openPopup('popupTicket')">Замовити квиток</button></td>
+      </tr>
+
+      <tr>
+        <td>Одеса — Зелений театр</td>
+        <td>700</td>
+        <td>09.11.2025, 19:30</td>
+        <td><button class="btn" onclick="openPopup('popupTicket')">Замовити квиток</button></td>
+      </tr>
+
+      <tr>
+        <td>Харків — ArtZavod</td>
+        <td>500</td>
+        <td>16.11.2025, 19:00</td>
+        <td><button class="btn" onclick="openPopup('popupTicket')">Замовити квиток</button></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="members" id="about">
+  <div class="member"><img src="images/max.png"><h3>Максим — гітара</h3></div>
+  <div class="member"><img src="images/olena.png"><h3>Олена — вокал</h3></div>
+  <div class="member"><img src="images/taras.png"><h3>Тарас — барабани</h3></div>
+</section>
+</div>
+
+<section class="history" id="history">
+  <div class="history-container">
+    <h2 class="history-title">Наша історія</h2>
+    <img src="images/bg-img.png" alt="Концерт гурту" class="history-image">
+     <div class="history-content">
+      <p>«Грім та Грім» народився з бажання створювати музику, яка відчувається серцем. Ми почали свій шлях у маленькій студії в центрі Києва, де кожен акорд, кожне слово було наповнене емоціями та переживаннями. Це було місце, де народжувались наші перші пісні, де ми вчились грати разом як єдиний організм.</p>
+      <p>За роки нашої діяльності ми виступили на десятках сцен, від невеликих клубів до великих фестивалів. Наша музика — це поєднання традиційного року з сучасними елементами, що робить її унікальною та впізнаваною. Ми не боїмось експериментувати з звуком, додаючи електронні елементи або народні інструменти.</p>
+      <p>Кожен наш виступ — це не просто концерт, а справжня подія, де ми ділимось своєю енергією з глядачами та створюємо неповторну атмосферу. Ми віримо, що музика має силу об'єднувати людей, створювати спільність та надихати на зміни.</p>
+      <p>Наш колектив складається з досвідчених музикантів, кожен з яких привносить свій унікальний стиль та бачення. Максим створює неймовірні гітарні рифи, Олена зачаровує своїм вокалом, а Тарас тримає ритм, який змушує серця битися в унісон з музикою.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-header">
+    <h2>Зв’яжіться з нами</h2>
+    <p>Хочеш замовити виступ або задати питання?</p>
+  </div>
+
+  <div class="contact-content">
+    <form class="contact-form" method="GET" onsubmit="return validateForm()">
+      <div class="two-inputs">
+        <input type="text" id="name" name="name" placeholder="Ім'я" />
+        <input type="email" id="email" name="email" placeholder="Email" />
+      </div>
+      <textarea id="message" name="message" placeholder="Ваше повідомлення"></textarea>
+      <button type="submit">Відправити</button>
+    </form>
+
+    <div class="contact-map">
+      <div class="map-box">
+        <div class="map-title">Наше місце знаходження</div>
+        <iframe src="https://maps.google.com/maps?q=Kyiv&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <div>
+      <p>© 2025 «Грім та Грім». Всі права захищені.</p>
+      <p>
+        <a href="mailto:booking@lotoplay">booking@lotoplay</a> · 
+        <a href="tel:+380991234567">+38 (099) 123-45-67</a>
+      </p>
+    </div>
+
+    <p class="social-links">
+      <a href="https://www.instagram.com/">Instagram</a> 
+      <a href="https://www.youtube.com/">YouTube</a> 
+      <a href="https://www.facebook.com/oleksii.holoborodov/">Facebook</a>
+    </p>
+  </div>
+</footer>
+
+<!-- POPUP -->
+<div class="popup" id="popupTicket">
+  <div class="popup-content">
+    <span class="popup-close" onclick="closePopup('popupTicket')">&times;</span>
+    <h3>Замовлення квитка</h3>
+    <p>Дякуємо за інтерес! Скоро з’явиться онлайн-продаж.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
